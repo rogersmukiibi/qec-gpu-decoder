@@ -6,15 +6,15 @@ Each day lists its reading and build tasks. Tick each task when it is done. Tick
 
 **Mon 23 Nov**
 
-- [ ] Read Nielsen & Chuang 2.1–2.2: qubit states and the Bloch sphere
+- [x] Read Nielsen & Chuang 2.1–2.2: qubit states and the Bloch sphere
 - [x] Create the GitHub repo
-- [ ] Set up the Python environment
-- [ ] Install NumPy, Stim, PyMatching and CUDA-Q
-- [ ] Run one CUDA-Q kernel on GPU 1
+- [x] Set up the Python environment
+- [x] Install NumPy, Stim, PyMatching and CUDA-Q
+- [x] Run one CUDA-Q kernel on GPU 1
 
 **Tue 24 Nov**
 
-- [ ] Read N&C 4.1–4.2: single-qubit gates, Pauli matrices, Hadamard and phase gates
+- [x] Read N&C 4.1–4.2: single-qubit gates, Pauli matrices, Hadamard and phase gates
 - [ ] Write the NumPy state-vector simulator core
 - [ ] Add single-qubit gates to the simulator
 

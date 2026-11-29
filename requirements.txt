@@ -6,3 +6,4 @@ cudaq
 matplotlib
 torch
 qutip
+ipykernel

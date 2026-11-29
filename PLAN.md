@@ -39,7 +39,7 @@ By 14 Feb 2027: a public GPU-accelerated QEC decoder benchmark, a technical repo
 
 ## Resources
 
-- Nielsen & Chuang, *Quantum Computation and Quantum Information* (textbook)
+- [Nielsen & Chuang, *Quantum Computation and Quantum Information*](http://profmcruz.wordpress.com/wp-content/uploads/2017/08/quantum-computation-and-quantum-information-nielsen-chuang.pdf) (textbook)
 - [Gottesman, stabilizer codes thesis](https://arxiv.org/abs/quant-ph/9705052)
 - [Pesah, intro to QEC blog series](https://arthurpesah.me/blog/2022-01-25-intro-qec-1/)
 - [Fowler et al., surface codes](https://arxiv.org/abs/1208.0928)
